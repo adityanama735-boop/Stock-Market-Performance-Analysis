@@ -1,2 +1,0 @@
-This project showcases an interactive dashboard built using Power BI to analyze stock market data. It provides insights into price trends, trading volume, and overall market performance, helping users understand market behavior effectively.
-The objective of this project is to explore and analyze stock market data to identify trends, patterns, and key indicators that can support better financial analysis and decision-making.
